@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Wedding Invitation</title>
+    <style>
+        :root { --gold: #c5a059; --dark: #2c3e50; --light: #fdfcfb; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: var(--light); color: var(--dark); margin: 0; display: flex; justify-content: center; align-items: center; min-height: 100vh; }
+        .card { background: white; width: 90%; max-width: 500px; padding: 40px; border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); border: 2px solid var(--gold); text-align: center; }
+        h2 { font-style: italic; color: var(--gold); margin-bottom: 5px; }
+        h1 { font-size: 2.5em; margin-top: 0; letter-spacing: 2px; }
+        .divider { height: 2px; width: 50px; background: var(--gold); margin: 20px auto; }
+        .details { font-size: 1.1em; line-height: 1.6; }
+        .guest-section { background: #f9f6f0; padding: 15px; border-radius: 10px; margin: 20px 0; border-left: 5px solid var(--gold); }
+        .btn { display: inline-block; padding: 12px 25px; background: var(--gold); color: white; text-decoration: none; border-radius: 50px; transition: 0.3s; font-weight: bold; margin-top: 20px; }
+        .btn:hover { background: #af8d4a; transform: translateY(-3px); }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <h2>The Wedding of</h2>
+        <h1>RAKA & AMEL</h1>
+        <div class="divider"></div>
+        
+        <p>Kepada Yth. Bapak/Ibu/Saudara/i:</p>
+        <div class="guest-section">
+            <h3 id="nama-tamu">[Nama Tamu di Sini]</h3>
+        </div>
+
+        <div class="details">
+            <p><strong>Sabtu, 20 Juni 2026</strong><br>
+            Pukul 09.00 - 13.00 WIB</p>
+            <p><strong>Gedung Asmara Dana</strong><br>
+            Jl. Bahagia No. 7, Jakarta</p>
+        </div>
+
+        <a href="https://maps.google.com" target="_blank" class="btn">📍 Buka Google Maps</a>
+        <p style="font-size: 0.8em; margin-top: 30px; color: #999;">Mohon doa restu Anda.</p>
+    </div>
+
+</body>
+</html>
